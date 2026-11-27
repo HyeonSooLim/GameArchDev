@@ -1,0 +1,48 @@
+{
+  "name": "GameArch.MasterMemory.Editor",
+  "rootNamespace": "GameArch.MasterMemory.Editor",
+  "references": [
+    "GameArch.Core",
+    "GameArch.Core.Editor",
+    "GameArch.MasterMemory",
+    "Unity.Addressables",
+    "Unity.Addressables.Editor",
+    "Unity.ResourceManager",
+    "MessagePack",
+    "MessagePack.Annotations",
+    "MasterMemory",
+    "MasterMemory.Annotations"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.cysharp.mastermemory",
+      "expression": "",
+      "define": "GAMEARCH_MASTERMEMORY"
+    },
+    {
+      "name": "com.unity.addressables",
+      "expression": "",
+      "define": "GAMEARCH_ADDRESSABLES"
+    },
+    {
+      "name": "com.unity.nuget.newtonsoft-json",
+      "expression": "",
+      "define": "GAMEARCH_NEWTONSOFT_JSON"
+    },
+    {
+      "name": "com.neuecc.messagepack",
+      "expression": "",
+      "define": "GAMEARCH_MESSAGEPACK"
+    }
+  ],
+  "noEngineReferences": false
+}

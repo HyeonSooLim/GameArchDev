@@ -1,0 +1,45 @@
+{
+  "name": "GameArch.MasterMemory",
+  "rootNamespace": "GameArch.MasterMemory",
+  "references": [
+    "GameArch.Core",
+    "Unity.Addressables",
+    "Unity.ResourceManager",
+    "UniTask",
+    "UniTask.Addressables",
+    "MessagePack",
+    "MessagePack.Annotations",
+    "MasterMemory",
+    "MasterMemory.Annotations"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [
+    {
+      "name": "com.cysharp.mastermemory",
+      "expression": "",
+      "define": "GAMEARCH_MASTERMEMORY"
+    },
+    {
+      "name": "com.unity.addressables",
+      "expression": "",
+      "define": "GAMEARCH_ADDRESSABLES"
+    },
+    {
+      "name": "com.cysharp.unitask",
+      "expression": "",
+      "define": "GAMEARCH_UNITASK"
+    },
+    {
+      "name": "com.neuecc.messagepack",
+      "expression": "",
+      "define": "GAMEARCH_MESSAGEPACK"
+    }
+  ],
+  "noEngineReferences": false
+}

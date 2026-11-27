@@ -1,0 +1,24 @@
+{
+  "name": "com.gamearch.mastermemory",
+  "version": "1.0.0",
+  "displayName": "GameArch MasterMemory",
+  "description": "Real MasterMemory (MemoryDatabase) runtime loader and Excel-to-DatabaseBuilder binary exporter built on top of GameArch Core.",
+  "unity": "6000.0",
+  "dependencies": {
+    "com.gamearch.core": "1.0.0"
+  },
+  "keywords": [
+    "architecture",
+    "mastermemory",
+    "messagepack",
+    "database",
+    "excel"
+  ],
+  "samples": [
+    {
+      "displayName": "MasterMemory Setup",
+      "description": "Sample [MemoryTable] records and MasterMemoryDataService implementation.",
+      "path": "Samples~/MasterMemorySetup"
+    }
+  ]
+}

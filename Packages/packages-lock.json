@@ -1,5 +1,19 @@
 {
   "dependencies": {
+    "com.gamearch.core": {
+      "version": "file:com.gamearch.core",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {}
+    },
+    "com.gamearch.mastermemory": {
+      "version": "file:com.gamearch.mastermemory",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.gamearch.core": "1.0.0"
+      }
+    },
     "com.unity.2d.animation": {
       "version": "13.0.6",
       "depth": 0,

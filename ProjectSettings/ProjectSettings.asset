@@ -681,7 +681,7 @@ PlayerSettings:
   webWasm2023: 0
   webEnableSubmoduleStrippingCompatibility: 0
   scriptingDefineSymbols:
-    Standalone: GAMEARCH_MESSAGEPACK;GAMEARCH_MASTERMEMORY;GAMEARCH_NEWTONSOFT_JSON
+    Standalone: GAMEARCH_MESSAGEPACK;GAMEARCH_MINIEXCEL
   additionalCompilerArguments:
     Standalone: []
   platformArchitecture: {}
